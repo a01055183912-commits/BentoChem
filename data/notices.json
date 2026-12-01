@@ -1,95 +1,7 @@
 {
- "updatedAt": "2026-11-30T03:00:40.475Z",
+ "updatedAt": "2026-12-01T10:17:09.443Z",
  "errors": {},
  "items": [
-  {
-   "src": "btp",
-   "org": "부산테크노파크",
-   "id": "9582687",
-   "title": "신평장림 에너지자급자족 입주기업 에너지 효율화 지원 사업 수요기업 모집 공고",
-   "status": "진행",
-   "start": "2026-11-17",
-   "end": "2026-11-30",
-   "url": "https://www.btp.or.kr/kor/CMS/Board/Board.do?mCode=MN013&mode=view&mgr_seq=16&board_seq=9582687",
-   "summary": ""
-  },
-  {
-   "src": "btp",
-   "org": "부산테크노파크",
-   "id": "9581621",
-   "title": "2026 지산학 브랜치 기업「현장솔루션 랩(lab)」참여 기업 모집 공고",
-   "status": "진행",
-   "start": "2026-03-30",
-   "end": "2026-11-30",
-   "url": "https://www.btp.or.kr/kor/CMS/Board/Board.do?mCode=MN013&mode=view&mgr_seq=16&board_seq=9581621",
-   "summary": ""
-  },
-  {
-   "src": "btp",
-   "org": "부산테크노파크",
-   "id": "9581349",
-   "title": "2026년도 부산 가명정보활용지원센터 컨설팅 지원사업 모집공고",
-   "status": "진행",
-   "start": "2026-01-13",
-   "end": "2026-11-30",
-   "url": "https://www.btp.or.kr/kor/CMS/Board/Board.do?mCode=MN013&mode=view&mgr_seq=16&board_seq=9581349",
-   "summary": ""
-  },
-  {
-   "src": "bipa",
-   "org": "부산정보산업진흥원",
-   "id": "85504",
-   "title": "2026년 지역 게임 IP 콘텐츠 글로벌 확장 및 사업화 컨설팅 공고",
-   "status": "접수중",
-   "start": "2026-11-22",
-   "end": "2026-11-30",
-   "url": "https://bipa.kr/board/business/view?seq=85504",
-   "summary": ""
-  },
-  {
-   "src": "bipa",
-   "org": "부산정보산업진흥원",
-   "id": "85497",
-   "title": "2026년 부산글로벌웹툰센터 창작지원실 2차 입주모집 추가 공고",
-   "status": "접수중",
-   "start": "2026-11-17",
-   "end": "2026-11-30",
-   "url": "https://bipa.kr/board/business/view?seq=85497",
-   "summary": ""
-  },
-  {
-   "src": "bipa",
-   "org": "부산정보산업진흥원",
-   "id": "85203",
-   "title": "2026년 ICT 중소기업 정보보호 지원 사업 수요기업 모집",
-   "status": "접수중",
-   "start": "2026-07-01",
-   "end": "2026-11-30",
-   "url": "https://bipa.kr/board/business/view?seq=85203",
-   "summary": ""
-  },
-  {
-   "src": "bipa",
-   "org": "부산정보산업진흥원",
-   "id": "84939",
-   "title": "부산 클라우드 혁신센터(부산CIC) 멤버십 프로그램 참여기업 모집 공고",
-   "status": "접수중",
-   "start": "2026-04-10",
-   "end": "2026-11-30",
-   "url": "https://bipa.kr/board/business/view?seq=84939",
-   "summary": ""
-  },
-  {
-   "src": "bipa",
-   "org": "부산정보산업진흥원",
-   "id": "85472",
-   "title": "「부산 가상증강현실 융복합센터」 입주모집공고",
-   "status": "접수중",
-   "start": "2026-11-03",
-   "end": "2026-12-01",
-   "url": "https://bipa.kr/board/business/view?seq=85472",
-   "summary": ""
-  },
   {
    "src": "btp",
    "org": "부산테크노파크",
@@ -110,6 +22,17 @@
    "start": "2026-11-25",
    "end": "2026-12-02",
    "url": "https://www.btp.or.kr/kor/CMS/Board/Board.do?mCode=MN013&mode=view&mgr_seq=16&board_seq=9582717",
+   "summary": ""
+  },
+  {
+   "src": "bipa",
+   "org": "부산정보산업진흥원",
+   "id": "85472",
+   "title": "「부산 가상증강현실 융복합센터」 입주 기업 모집 연장 공고",
+   "status": "접수중",
+   "start": "2026-11-03",
+   "end": "2026-12-08",
+   "url": "https://bipa.kr/board/business/view?seq=85472",
    "summary": ""
   },
   {
@@ -187,6 +110,17 @@
    "start": "2026-08-25",
    "end": "2026-12-11",
    "url": "https://www.btp.or.kr/kor/CMS/Board/Board.do?mCode=MN013&mode=view&mgr_seq=16&board_seq=9582309",
+   "summary": ""
+  },
+  {
+   "src": "btp",
+   "org": "부산테크노파크",
+   "id": "9582729",
+   "title": "『부산광역시 해운항만산업 우수기업 인증 및 지원 사업』 역량강화 지원사업 모집 공고(정책연구 2차)",
+   "status": "진행",
+   "start": "2026-11-30",
+   "end": "2026-12-13",
+   "url": "https://www.btp.or.kr/kor/CMS/Board/Board.do?mCode=MN013&mode=view&mgr_seq=16&board_seq=9582729",
    "summary": ""
   },
   {
