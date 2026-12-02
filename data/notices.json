@@ -1,27 +1,16 @@
 {
- "updatedAt": "2026-12-01T10:17:09.443Z",
+ "updatedAt": "2026-12-02T17:05:58.677Z",
  "errors": {},
  "items": [
   {
-   "src": "btp",
-   "org": "부산테크노파크",
-   "id": "9582719",
-   "title": "2026년 블록체인 특화 클러스터 조성 사업 민간위탁사업비 회계 정산기관 모집",
-   "status": "진행",
-   "start": "2026-11-26",
-   "end": "2026-12-02",
-   "url": "https://www.btp.or.kr/kor/CMS/Board/Board.do?mCode=MN013&mode=view&mgr_seq=16&board_seq=9582719",
-   "summary": ""
-  },
-  {
-   "src": "btp",
-   "org": "부산테크노파크",
-   "id": "9582717",
-   "title": "차세대 항공 첨단제조 실증센터 건축 감독권한대행 등 건설사업관리용역 공사감독자 배치기준(안) 공고",
-   "status": "진행",
-   "start": "2026-11-25",
-   "end": "2026-12-02",
-   "url": "https://www.btp.or.kr/kor/CMS/Board/Board.do?mCode=MN013&mode=view&mgr_seq=16&board_seq=9582717",
+   "src": "bipa",
+   "org": "부산정보산업진흥원",
+   "id": "85530",
+   "title": "2026년 부산 양자기술 밋업데이(2차)",
+   "status": "접수중",
+   "start": "2026-12-02",
+   "end": "2026-12-06",
+   "url": "https://bipa.kr/board/business/view?seq=85530",
    "summary": ""
   },
   {
