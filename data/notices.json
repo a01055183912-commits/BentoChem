@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T21:15:48.142Z",
+ "updatedAt": "2026-12-04T10:51:38.245Z",
  "errors": {},
  "items": [
   {
@@ -102,6 +102,17 @@
    "summary": ""
   },
   {
+   "src": "bsia",
+   "org": "부산기술창업투자원",
+   "id": "72",
+   "title": "2026년 창업공간100 입주기업 모집공고(4차)",
+   "status": "진행중",
+   "start": "2026-12-04",
+   "end": "2026-12-11",
+   "url": "https://www.bsia.or.kr/announcements/72?mcode=an011",
+   "summary": "창업공간 · 부산창업공간100 운영사업"
+  },
+  {
    "src": "btp",
    "org": "부산테크노파크",
    "id": "9582729",
@@ -132,6 +143,17 @@
    "start": "2026-10-14",
    "end": "2026-12-18",
    "url": "https://bipa.kr/board/business/view?seq=85405",
+   "summary": ""
+  },
+  {
+   "src": "btp",
+   "org": "부산테크노파크",
+   "id": "9582734",
+   "title": "2026 신발산업 해외물류 바우처 지원사업 참가기업 모집공고(제한완화)",
+   "status": "진행",
+   "start": "2026-12-04",
+   "end": "2026-12-23",
+   "url": "https://www.btp.or.kr/kor/CMS/Board/Board.do?mCode=MN013&mode=view&mgr_seq=16&board_seq=9582734",
    "summary": ""
   },
   {
