@@ -1,20 +1,9 @@
 {
- "updatedAt": "2026-12-09T06:16:07.688Z",
+ "updatedAt": "2026-12-10T10:03:07.873Z",
  "errors": {
   "dcb": "게시판 구조를 찾지 못했습니다 (사이트 개편 가능성)"
  },
  "items": [
-  {
-   "src": "bipa",
-   "org": "부산정보산업진흥원",
-   "id": "85512",
-   "title": "K-해양 AI 벨트 얼라이언스 참여 수요조사",
-   "status": "접수중",
-   "start": "2026-11-24",
-   "end": "2026-12-09",
-   "url": "https://bipa.kr/board/business/view?seq=85512",
-   "summary": ""
-  },
   {
    "src": "btp",
    "org": "부산테크노파크",
