@@ -1,53 +1,9 @@
 {
- "updatedAt": "2026-12-10T10:03:07.873Z",
+ "updatedAt": "2026-12-11T11:14:21.984Z",
  "errors": {
   "dcb": "게시판 구조를 찾지 못했습니다 (사이트 개편 가능성)"
  },
  "items": [
-  {
-   "src": "btp",
-   "org": "부산테크노파크",
-   "id": "9581897",
-   "title": "부산 첨단신발융합허브센터(감전단지) 입주기업 모집공고(상시)",
-   "status": "진행",
-   "start": "2026-05-18",
-   "end": "2026-12-10",
-   "url": "https://www.btp.or.kr/kor/CMS/Board/Board.do?mCode=MN013&mode=view&mgr_seq=16&board_seq=9581897",
-   "summary": ""
-  },
-  {
-   "src": "btp",
-   "org": "부산테크노파크",
-   "id": "9581740",
-   "title": "첨단신발융합허브센터 공장동 신규 입주기업 상시모집 공고(변경)",
-   "status": "진행",
-   "start": "2026-04-13",
-   "end": "2026-12-10",
-   "url": "https://www.btp.or.kr/kor/CMS/Board/Board.do?mCode=MN013&mode=view&mgr_seq=16&board_seq=9581740",
-   "summary": ""
-  },
-  {
-   "src": "btp",
-   "org": "부산테크노파크",
-   "id": "9581564",
-   "title": "첨단신발융합허브센터 공장동 신규 입주기업 상시모집 공고",
-   "status": "진행",
-   "start": "2026-03-10",
-   "end": "2026-12-10",
-   "url": "https://www.btp.or.kr/kor/CMS/Board/Board.do?mCode=MN013&mode=view&mgr_seq=16&board_seq=9581564",
-   "summary": ""
-  },
-  {
-   "src": "btp",
-   "org": "부산테크노파크",
-   "id": "9581525",
-   "title": "「2026 데이터 기반 융복합 서비스 개발 컨설팅 지원」 공고",
-   "status": "진행",
-   "start": "2026-03-05",
-   "end": "2026-12-10",
-   "url": "https://www.btp.or.kr/kor/CMS/Board/Board.do?mCode=MN013&mode=view&mgr_seq=16&board_seq=9581525",
-   "summary": ""
-  },
   {
    "src": "btp",
    "org": "부산테크노파크",
@@ -69,17 +25,6 @@
    "end": "2026-12-11",
    "url": "https://www.btp.or.kr/kor/CMS/Board/Board.do?mCode=MN013&mode=view&mgr_seq=16&board_seq=9582309",
    "summary": ""
-  },
-  {
-   "src": "bsia",
-   "org": "부산기술창업투자원",
-   "id": "72",
-   "title": "2026년 창업공간100 입주기업 모집공고(4차)",
-   "status": "진행중",
-   "start": "2026-12-04",
-   "end": "2026-12-11",
-   "url": "https://www.bsia.or.kr/announcements/72?mcode=an011",
-   "summary": "창업공간 · 부산창업공간100 운영사업"
   },
   {
    "src": "btp",
@@ -244,6 +189,17 @@
    "start": "2026-02-19",
    "end": "2026-12-31",
    "url": "https://bipa.kr/board/business/view?seq=84829",
+   "summary": ""
+  },
+  {
+   "src": "bipa",
+   "org": "부산정보산업진흥원",
+   "id": "85550",
+   "title": "부산 글로벌게임센터(BGC) 오렌지플래닛 입주모집 공고",
+   "status": "접수중",
+   "start": "2026-12-11",
+   "end": "2027-01-04",
+   "url": "https://bipa.kr/board/business/view?seq=85550",
    "summary": ""
   },
   {
