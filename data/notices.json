@@ -1,31 +1,9 @@
 {
- "updatedAt": "2026-12-11T11:14:21.984Z",
+ "updatedAt": "2026-12-12T11:34:55.579Z",
  "errors": {
   "dcb": "게시판 구조를 찾지 못했습니다 (사이트 개편 가능성)"
  },
  "items": [
-  {
-   "src": "btp",
-   "org": "부산테크노파크",
-   "id": "9582475",
-   "title": "2026 신발산업 해외물류 바우처 지원사업 참가기업 모집공고(지원범위확대)",
-   "status": "진행",
-   "start": "2026-09-22",
-   "end": "2026-12-11",
-   "url": "https://www.btp.or.kr/kor/CMS/Board/Board.do?mCode=MN013&mode=view&mgr_seq=16&board_seq=9582475",
-   "summary": ""
-  },
-  {
-   "src": "btp",
-   "org": "부산테크노파크",
-   "id": "9582309",
-   "title": "신발산업진흥센터 입주기업 상시 모집 공고",
-   "status": "진행",
-   "start": "2026-08-25",
-   "end": "2026-12-11",
-   "url": "https://www.btp.or.kr/kor/CMS/Board/Board.do?mCode=MN013&mode=view&mgr_seq=16&board_seq=9582309",
-   "summary": ""
-  },
   {
    "src": "btp",
    "org": "부산테크노파크",
