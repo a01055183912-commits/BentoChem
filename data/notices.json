@@ -1,20 +1,9 @@
 {
- "updatedAt": "2026-12-13T09:21:02.911Z",
+ "updatedAt": "2026-12-14T09:45:31.350Z",
  "errors": {
   "dcb": "게시판 구조를 찾지 못했습니다 (사이트 개편 가능성)"
  },
  "items": [
-  {
-   "src": "btp",
-   "org": "부산테크노파크",
-   "id": "9582729",
-   "title": "『부산광역시 해운항만산업 우수기업 인증 및 지원 사업』 역량강화 지원사업 모집 공고(정책연구 2차)",
-   "status": "진행",
-   "start": "2026-11-30",
-   "end": "2026-12-13",
-   "url": "https://www.btp.or.kr/kor/CMS/Board/Board.do?mCode=MN013&mode=view&mgr_seq=16&board_seq=9582729",
-   "summary": ""
-  },
   {
    "src": "bsbsc",
    "org": "부산소상공인지원센터",
