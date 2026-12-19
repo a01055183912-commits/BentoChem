@@ -1,20 +1,9 @@
 {
- "updatedAt": "2026-12-18T01:03:58.284Z",
+ "updatedAt": "2026-12-19T00:57:10.519Z",
  "errors": {
   "dcb": "게시판 구조를 찾지 못했습니다 (사이트 개편 가능성)"
  },
  "items": [
-  {
-   "src": "bipa",
-   "org": "부산정보산업진흥원",
-   "id": "85405",
-   "title": "사이버보안 원격 보안관제 수요기업 모집",
-   "status": "접수중",
-   "start": "2026-10-14",
-   "end": "2026-12-18",
-   "url": "https://bipa.kr/board/business/view?seq=85405",
-   "summary": ""
-  },
   {
    "src": "btp",
    "org": "부산테크노파크",
