@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T02:02:00.408Z",
+ "updatedAt": "2026-12-25T01:58:30.219Z",
  "errors": {
   "dcb": "게시판 구조를 찾지 못했습니다 (사이트 개편 가능성)"
  },
@@ -128,17 +128,6 @@
   {
    "src": "bipa",
    "org": "부산정보산업진흥원",
-   "id": "85155",
-   "title": "「AX 에이지테크 레퍼런스-업 프로젝트」 일반 실증 수요처 Pool 안내 (상시)",
-   "status": "접수중",
-   "start": "2026-06-18",
-   "end": "2026-12-31",
-   "url": "https://bipa.kr/board/business/view?seq=85155",
-   "summary": ""
-  },
-  {
-   "src": "bipa",
-   "org": "부산정보산업진흥원",
    "id": "84829",
    "title": "「부산AI실증지원센터 운영」 고성능 컴퓨터(HPC) 이용 지원사업 참여자(기업) 모집",
    "status": "접수중",
@@ -189,6 +178,28 @@
    "start": "2026-10-01",
    "end": "2027-01-31",
    "url": "https://www.btp.or.kr/kor/CMS/Board/Board.do?mCode=MN013&mode=view&mgr_seq=16&board_seq=9582503",
+   "summary": ""
+  },
+  {
+   "src": "bipa",
+   "org": "부산정보산업진흥원",
+   "id": "85155",
+   "title": "「해양문화도시 기반 에이지테크 실증거점 조성 사업」 일반 실증 수요처 Pool 안내 (상시)",
+   "status": "접수중",
+   "start": "2026-06-18",
+   "end": "2027-11-30",
+   "url": "https://bipa.kr/board/business/view?seq=85155",
+   "summary": ""
+  },
+  {
+   "src": "bipa",
+   "org": "부산정보산업진흥원",
+   "id": "85153",
+   "title": "「해양문화도시 기반 에이지테크 실증거점 조성 사업」 일반 실증 수요처 상시 모집 공고",
+   "status": "접수중",
+   "start": "2026-06-17",
+   "end": "2027-11-30",
+   "url": "https://bipa.kr/board/business/view?seq=85153",
    "summary": ""
   },
   {
