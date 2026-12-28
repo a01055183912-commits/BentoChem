@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T01:05:19.500Z",
+ "updatedAt": "2026-12-28T01:47:21.641Z",
  "errors": {
   "dcb": "게시판 구조를 찾지 못했습니다 (사이트 개편 가능성)"
  },
@@ -167,6 +167,17 @@
    "start": "2026-12-16",
    "end": "2027-01-07",
    "url": "https://bipa.kr/board/business/view?seq=85560",
+   "summary": ""
+  },
+  {
+   "src": "bipa",
+   "org": "부산정보산업진흥원",
+   "id": "85572",
+   "title": "「부산 가상증강현실 융복합센터」 입주 기업 모집 공고",
+   "status": "접수중",
+   "start": "2026-12-28",
+   "end": "2027-01-13",
+   "url": "https://bipa.kr/board/business/view?seq=85572",
    "summary": ""
   },
   {
