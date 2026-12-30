@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T04:03:46.951Z",
+ "updatedAt": "2026-12-30T02:19:32.184Z",
  "errors": {
   "dcb": "게시판 구조를 찾지 못했습니다 (사이트 개편 가능성)"
  },
@@ -14,17 +14,6 @@
    "end": "2026-12-30",
    "url": "https://www.bsia.or.kr/announcements/73?mcode=an011",
    "summary": "창업공간 · CENTAP운영사업"
-  },
-  {
-   "src": "bipa",
-   "org": "부산정보산업진흥원",
-   "id": "85557",
-   "title": "2026 실감형 인터랙티브 게임 제작지원 및 실증 사업공고",
-   "status": "접수중",
-   "start": "2026-12-15",
-   "end": "2026-12-30",
-   "url": "https://bipa.kr/board/business/view?seq=85557",
-   "summary": ""
   },
   {
    "src": "bsbsc",
@@ -178,6 +167,17 @@
    "start": "2026-12-28",
    "end": "2027-01-13",
    "url": "https://bipa.kr/board/business/view?seq=85572",
+   "summary": ""
+  },
+  {
+   "src": "btp",
+   "org": "부산테크노파크",
+   "id": "9582796",
+   "title": "2027년 글로벌강소기업 모집 공고",
+   "status": "진행",
+   "start": "2026-12-30",
+   "end": "2027-01-15",
+   "url": "https://www.btp.or.kr/kor/CMS/Board/Board.do?mCode=MN013&mode=view&mgr_seq=16&board_seq=9582796",
    "summary": ""
   },
   {
