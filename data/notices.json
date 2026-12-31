@@ -1,20 +1,9 @@
 {
- "updatedAt": "2026-12-30T02:19:32.184Z",
+ "updatedAt": "2026-12-31T02:00:39.786Z",
  "errors": {
   "dcb": "게시판 구조를 찾지 못했습니다 (사이트 개편 가능성)"
  },
  "items": [
-  {
-   "src": "bsia",
-   "org": "부산기술창업투자원",
-   "id": "73",
-   "title": "「스타트업 커뮤니티 라운지」입주기업 관리 위탁 운영사 모집 공고",
-   "status": "진행중",
-   "start": "2026-12-23",
-   "end": "2026-12-30",
-   "url": "https://www.bsia.or.kr/announcements/73?mcode=an011",
-   "summary": "창업공간 · CENTAP운영사업"
-  },
   {
    "src": "bsbsc",
    "org": "부산소상공인지원센터",
